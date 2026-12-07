@@ -68,7 +68,7 @@
       "safari": "16.4",
       "edge": "85"
     },
-    "globalUsage": 95.8,
+    "globalUsage": 95.7,
     "tailwindEquivalent": null
   },
   {
@@ -116,7 +116,7 @@
       "safari": "26.2",
       "edge": "123"
     },
-    "globalUsage": 87.9,
+    "globalUsage": 87.8,
     "tailwindEquivalent": null
   },
   {
@@ -140,7 +140,7 @@
       "safari": "15.4",
       "edge": "105"
     },
-    "globalUsage": 96.1,
+    "globalUsage": 96,
     "tailwindEquivalent": "v3.4+ has-* variant, e.g. has-[input:checked]:bg-blue-500"
   },
   {
@@ -260,7 +260,7 @@
       "safari": "26.0",
       "edge": "115"
     },
-    "globalUsage": 89.1,
+    "globalUsage": 90.1,
     "tailwindEquivalent": null
   },
   {
@@ -285,7 +285,7 @@
       "safari": "18",
       "edge": "111"
     },
-    "globalUsage": 93.2,
+    "globalUsage": 93.3,
     "tailwindEquivalent": null
   },
   {
@@ -314,7 +314,7 @@
         "edge": "125"
       }
     },
-    "globalUsage": 2.7,
+    "globalUsage": 5.6,
     "tailwindEquivalent": null
   },
   {
@@ -339,7 +339,7 @@
       "safari": "17.5",
       "edge": "117"
     },
-    "globalUsage": 93.4,
+    "globalUsage": 93.5,
     "tailwindEquivalent": "v4 starting: variant, e.g. starting:opacity-0"
   },
   {
@@ -363,7 +363,7 @@
       "safari": "17.5",
       "edge": "130"
     },
-    "globalUsage": 89.3,
+    "globalUsage": 89.5,
     "tailwindEquivalent": "v3.4+ text-balance and text-pretty utilities"
   },
   {
@@ -411,7 +411,7 @@
       "safari": "17",
       "edge": "127"
     },
-    "globalUsage": 89.8,
+    "globalUsage": 90,
     "tailwindEquivalent": null
   },
   {
@@ -435,7 +435,7 @@
       "safari": "18.2",
       "edge": "132"
     },
-    "globalUsage": 87.9,
+    "globalUsage": 88.3,
     "tailwindEquivalent": null
   },
   {
@@ -507,7 +507,7 @@
       "safari": "27",
       "edge": "135"
     },
-    "globalUsage": 76,
+    "globalUsage": 79.2,
     "tailwindEquivalent": null
   },
   {
@@ -579,7 +579,7 @@
       "safari": "16.5",
       "edge": "119"
     },
-    "globalUsage": 94.3,
+    "globalUsage": 94.4,
     "tailwindEquivalent": "v3.4+ user-valid: and user-invalid: variants"
   },
   {
@@ -603,7 +603,7 @@
       "safari": "17.4",
       "edge": "118"
     },
-    "globalUsage": 93.2,
+    "globalUsage": 93.5,
     "tailwindEquivalent": null
   },
   {
@@ -627,7 +627,7 @@
       "safari": "26.2",
       "edge": "93"
     },
-    "globalUsage": 45.2,
+    "globalUsage": 43.7,
     "tailwindEquivalent": "v3.2+ accent-* utilities, e.g. accent-blue-500"
   },
   {
@@ -723,7 +723,7 @@
       "safari": "26.0",
       "edge": "115"
     },
-    "globalUsage": 89.1,
+    "globalUsage": 90.1,
     "tailwindEquivalent": null
   },
   {
@@ -747,7 +747,7 @@
       "safari": "26.0",
       "edge": "115"
     },
-    "globalUsage": 89.1,
+    "globalUsage": 90.1,
     "tailwindEquivalent": null
   },
   {
@@ -771,7 +771,7 @@
       "safari": "26.0",
       "edge": "115"
     },
-    "globalUsage": 89.1,
+    "globalUsage": 90.1,
     "tailwindEquivalent": null
   },
   {
@@ -795,7 +795,7 @@
       "safari": "26.4",
       "edge": false
     },
-    "globalUsage": 11.3,
+    "globalUsage": 11,
     "tailwindEquivalent": null
   },
   {
@@ -843,7 +843,7 @@
       "safari": "26.0",
       "edge": "115"
     },
-    "globalUsage": 89.1,
+    "globalUsage": 90.1,
     "tailwindEquivalent": null
   },
   {
@@ -892,7 +892,7 @@
       "safari": "17.4",
       "edge": "123"
     },
-    "globalUsage": 91.6,
+    "globalUsage": 91.7,
     "tailwindEquivalent": null
   },
   {
@@ -916,7 +916,7 @@
       "safari": false,
       "edge": "148"
     },
-    "globalUsage": 69.4,
+    "globalUsage": 72,
     "tailwindEquivalent": null
   },
   {
@@ -964,7 +964,7 @@
       "safari": "18",
       "edge": "131"
     },
-    "globalUsage": 88.5,
+    "globalUsage": 88.8,
     "tailwindEquivalent": null
   },
   {
@@ -1060,7 +1060,7 @@
       "safari": "3.1",
       "edge": "12"
     },
-    "globalUsage": 97.6,
+    "globalUsage": 97.5,
     "tailwindEquivalent": null
   },
   {
@@ -1158,7 +1158,7 @@
       "safari": "26",
       "edge": "147"
     },
-    "globalUsage": 81.8,
+    "globalUsage": 83.9,
     "tailwindEquivalent": null
   },
   {
@@ -1259,7 +1259,7 @@
         "edge": "125"
       }
     },
-    "globalUsage": 2.7,
+    "globalUsage": 5.6,
     "tailwindEquivalent": null
   },
   {
@@ -1283,7 +1283,7 @@
       "safari": "26.0",
       "edge": "115"
     },
-    "globalUsage": 89.1,
+    "globalUsage": 90.1,
     "tailwindEquivalent": null
   },
   {
@@ -1307,7 +1307,7 @@
       "safari": "16.4",
       "edge": "85"
     },
-    "globalUsage": 95.8,
+    "globalUsage": 95.7,
     "tailwindEquivalent": null
   },
   {
@@ -1403,7 +1403,7 @@
       "safari": false,
       "edge": "135"
     },
-    "globalUsage": 73.3,
+    "globalUsage": 73.7,
     "tailwindEquivalent": null
   },
   {
@@ -1427,7 +1427,7 @@
       "safari": "15.4",
       "edge": "105"
     },
-    "globalUsage": 96.1,
+    "globalUsage": 96,
     "tailwindEquivalent": null
   },
   {
@@ -1451,7 +1451,7 @@
       "safari": "5.1",
       "edge": "12"
     },
-    "globalUsage": 97.6,
+    "globalUsage": 97.5,
     "tailwindEquivalent": null
   },
   {
@@ -1549,7 +1549,7 @@
       "safari": "14.1",
       "edge": "89"
     },
-    "globalUsage": 96.6,
+    "globalUsage": 96.5,
     "tailwindEquivalent": "file:mr-3 file:rounded-md file:border-0 file:bg-blue-600 file:px-4 file:py-2 file:text-white"
   },
   {
@@ -1573,7 +1573,7 @@
       "safari": false,
       "edge": "104"
     },
-    "globalUsage": 77.8,
+    "globalUsage": 78,
     "tailwindEquivalent": null
   },
   {
@@ -1597,7 +1597,7 @@
       "safari": false,
       "edge": "140"
     },
-    "globalUsage": 72.5,
+    "globalUsage": 72.7,
     "tailwindEquivalent": null
   },
   {
@@ -1646,7 +1646,7 @@
       "safari": false,
       "edge": "143"
     },
-    "globalUsage": 71.9,
+    "globalUsage": 72,
     "tailwindEquivalent": null
   },
   {
@@ -1671,7 +1671,7 @@
       "safari": false,
       "edge": "133"
     },
-    "globalUsage": 68.8,
+    "globalUsage": 70.8,
     "tailwindEquivalent": null
   },
   {
@@ -1695,7 +1695,7 @@
       "safari": "26.0",
       "edge": "116"
     },
-    "globalUsage": 89.1,
+    "globalUsage": 90.1,
     "tailwindEquivalent": null
   },
   {
@@ -1719,7 +1719,7 @@
       "safari": false,
       "edge": "129"
     },
-    "globalUsage": 73.9,
+    "globalUsage": 74.3,
     "tailwindEquivalent": null
   },
   {
@@ -1743,7 +1743,7 @@
       "safari": false,
       "edge": "133"
     },
-    "globalUsage": 73.6,
+    "globalUsage": 74,
     "tailwindEquivalent": null
   },
   {
@@ -1768,7 +1768,7 @@
       "safari": "18.4",
       "edge": "137"
     },
-    "globalUsage": 88.8,
+    "globalUsage": 89,
     "tailwindEquivalent": null
   },
   {
@@ -1793,7 +1793,7 @@
       "safari": false,
       "edge": "117"
     },
-    "globalUsage": 76.4,
+    "globalUsage": 76.6,
     "tailwindEquivalent": null
   },
   {
@@ -1817,7 +1817,7 @@
       "safari": false,
       "edge": "139"
     },
-    "globalUsage": 72.6,
+    "globalUsage": 72.8,
     "tailwindEquivalent": null
   },
   {
@@ -1887,10 +1887,10 @@
     "browserSupport": {
       "chrome": "137",
       "firefox": false,
-      "safari": false,
+      "safari": "27.3",
       "edge": "137"
     },
-    "globalUsage": 71.2,
+    "globalUsage": 71.5,
     "tailwindEquivalent": null
   },
   {
@@ -1919,7 +1919,7 @@
         "edge": "125"
       }
     },
-    "globalUsage": 2.7,
+    "globalUsage": 5.6,
     "tailwindEquivalent": null
   },
   {
@@ -1943,7 +1943,7 @@
       "safari": "15.4",
       "edge": "105"
     },
-    "globalUsage": 96.1,
+    "globalUsage": 96,
     "tailwindEquivalent": "Tailwind's has-[] variant, e.g. has-[input[value=compact]:checked]:grid-cols-4 on the container (or group-has-[…] on a child)."
   },
   {

@@ -38,5 +38,21 @@
     "discoveredAt": "2026-11-23",
     "publishedDate": "2026-11-16",
     "excerpt": "Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value.\nStaggering Scroll-Driven Animations with anima"
+  },
+  {
+    "url": "https://nerdy.dev/anchored-auto-layout?utm_source=rss",
+    "title": "Anchored Auto Layout",
+    "sourceName": "Nerdy.dev (Adam Argyle)",
+    "discoveredAt": "2026-12-07",
+    "publishedDate": "2026-12-07",
+    "excerpt": "CSS Anchor positioning as HTML attributes"
+  },
+  {
+    "url": "https://www.oddbird.net/2026/11/30/designing-transitions/",
+    "title": "Designing View Transitions",
+    "sourceName": "OddBird Blog",
+    "discoveredAt": "2026-12-07",
+    "publishedDate": "2026-11-30",
+    "excerpt": "Designing the view transitions on your site\ncan add polish and usability by adding cues about\nhow content is repositioned as a user\ngoes through your application.\nSee more at web.dev »\nThe View Transition API increases the polish and usability of your site by adding cues about how content is reposit"
   }
 ]
