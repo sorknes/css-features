@@ -19,5 +19,6 @@
   { "name": "CSS-Tip (Temani Afif)", "url": "https://css-tip.com/", "kind": "html" },
   { "name": "OddBird Blog", "url": "https://www.oddbird.net/blog/", "kind": "rss" },
   { "name": "Smashing Magazine (CSS)", "url": "https://www.smashingmagazine.com/category/css/", "kind": "rss" },
-  { "name": "Igalia Blog", "url": "https://www.igalia.com/news/", "kind": "rss" }
+  { "name": "Igalia Blog", "url": "https://www.igalia.com/news/", "kind": "rss" },
+  { "name": "Kevin Powell", "url": "https://www.kevinpowell.co/articles", "kind": "html" }
 ]
